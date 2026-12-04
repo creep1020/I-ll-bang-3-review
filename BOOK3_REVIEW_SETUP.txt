@@ -1,0 +1,6 @@
+3권 전체복습 v079
+20일 × 30문장
+GitHub: I-ll-bang-3-Review (예정)
+Firebase: ilbbang3reviewUsers 권한 설정 필요
+551번 원문 일부 미확인
+실기기 테스트 및 배포 미실시
